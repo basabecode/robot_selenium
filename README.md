@@ -35,7 +35,7 @@ pip install -r requirements.txt
 python -m src.main
 ```
 
-Ingresa ciudades como "Bogotá" o "Ciudad de Medellín". Deja vacío para finalizar.
+Ingresa ciudades como "Bogotá" o "Ciudad de Medellín", puedes agregar varias desde la terminal, al finalizar Deja vacío y presiona enter.
 
 ### Procesar Ciudad Específica
 
